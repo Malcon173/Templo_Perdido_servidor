@@ -1,0 +1,15 @@
+{
+  "name": "templo-perdido-servidor",
+  "version": "1.0.0",
+  "description": "Servidor online (WebSocket) do jogo Templo Perdido",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
